@@ -133,6 +133,9 @@ ORDER BY tranche_effectifs DESC;
 
 Plafonner les essais avec `--maximum_bytes_billed`, comme pour la validation de `lakehouse-load`.
 
+Une première analyse croisée (dirigeants communs et procédures collectives) est dans
+[`analyse-reseau-procedures.md`](analyse-reseau-procedures.md).
+
 ## Exécution
 
 ### Tests locaux
